@@ -1,0 +1,30 @@
+.logo {
+    width: 220px;
+}
+
+nav {
+    padding: 20px 0;
+
+    .nav-flex,
+    .nav-links {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    ul {
+        display: flex;
+        gap: 20px;
+        list-style: none;
+        
+        a {
+            text-decoration: none;
+            padding-bottom: 3px;
+        }
+
+        a:hover {
+            box-shadow: 0 2px 0 var(--text-accent);
+        }
+    }
+}
+
