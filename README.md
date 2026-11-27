@@ -1,11 +1,6 @@
-# Starter
+# Portfolio
 
-This repository contains the starter files for this course's React
-exercises. To start the development server, run the following command in
-your terminal:
+This React application showcases the projects I've worked on during the Website Design Specialist program at Vanier College,
+a full-stack web development program.
 
-```sh
-npm run dev
-```
-
-Then open <http://localhost:3000> in your browser.
+[Go to the Portfolio Website](https://jenea-g.github.io/Portfolio/)
