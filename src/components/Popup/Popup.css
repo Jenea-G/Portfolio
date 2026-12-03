@@ -1,0 +1,51 @@
+.popup {
+    align-self: top;
+    justify-self: center;
+    top: 80px;
+    min-width: 400px;
+    width: 70%;
+    padding: 20px 30px;
+    overflow: hidden;
+    border: none;
+    background-color: var(--bg);
+    color: var(--text-primary);
+
+    .popup__heading {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 15px;
+
+        .heading__close-btn {
+            padding: 10px;
+            border: none;
+            background-color: transparent;
+            cursor: pointer;
+        }
+
+        h1 {
+            font-size: 40px;
+        }
+    }
+
+    .popup__content {
+        .popup__section-title {
+            text-transform: uppercase;
+            color: var(--text-basic);
+            font-size: 15px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            margin: 30px 0 10px;
+        }
+        p {
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 10px;
+        }
+    }
+}
+
+dialog:-internal-dialog-in-top-layer::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(3px);
+}
