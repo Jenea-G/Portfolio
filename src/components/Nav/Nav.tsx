@@ -29,7 +29,6 @@ export function Nav({onOpen}:NavProps) {
                     <ul>
                         <button className="link" onClick={onOpen}>Briefly about..</button>
                         {Navigation.map(link => <li key={link.id}><a href={link.url} target="_blank">{link.title}</a></li>)}
-                        <button>Fr</button>
                     </ul>
                 </div>
             </div>
